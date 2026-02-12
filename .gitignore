@@ -1,0 +1,46 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+/.idea/
+/.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Composer dependencies
+/vendor/
+composer.phar
+
+# Node modules
+/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs, cache, and temp
+*.log
+/logs/
+/tmp/
+/cache/
+*.cache
+
+# Uploaded files and runtime storage
+/uploads/
+/storage/
+/public/uploads/
+
+# PHPUnit
+.phpunit.result.cache
+
+# Build / distribution
+/dist/
+/build/
+
+# Misc
+.phpstorm.meta.php
+*.sqlite
+*.sqlite3
